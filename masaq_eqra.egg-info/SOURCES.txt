@@ -1,0 +1,11 @@
+README_EQRATECH_INTEGRATION.md
+analyze_quran_to_masaq.py
+pyproject.toml
+masaq_eqra.egg-info/PKG-INFO
+masaq_eqra.egg-info/SOURCES.txt
+masaq_eqra.egg-info/dependency_links.txt
+masaq_eqra.egg-info/entry_points.txt
+masaq_eqra.egg-info/top_level.txt
+vendor/__init__.py
+vendor/fvafk/__init__.py
+vendor/fvafk/operators_catalog.py

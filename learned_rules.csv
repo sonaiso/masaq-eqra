@@ -1,0 +1,12 @@
+segment,type,majority_tag,support,prob
+ال,Prefix,DET,10915,1.000
+ك,Prefix,PREP,295,0.997
+و,Prefix,CONJ,9585,0.994
+ب,Prefix,PREP,2108,0.984
+ت,Prefix,IMPERF_PREF,2366,0.958
+ن,Prefix,IMPERF_PREF,598,0.940
+ف,Prefix,CONJ,3001,0.926
+ي,Prefix,IMPERF_PREF,4958,0.909
+None,Suffix,None,11,1.000
+ة,Suffix,NSUFF_FEM_SG,2424,0.999
+ات,Suffix,NSUFF_FEM_PL,1044,0.991

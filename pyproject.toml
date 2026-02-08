@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "masaq-eqra"
+version = "0.1.0"
+description = "MASAQ↔Quran segmentation/tagging analysis utilities (rule-based, non-cheating)."
+readme = "README_EQRATECH_INTEGRATION.md"
+requires-python = ">=3.10"
+authors = [{name = "Hussein Hiyassat"}]
+dependencies = []
+
+[project.scripts]
+masaq-eqra-analyze = "analyze_quran_to_masaq:main"
+
+[tool.setuptools]
+py-modules = ["analyze_quran_to_masaq"]
+packages = ["vendor", "vendor.fvafk"]
+
+

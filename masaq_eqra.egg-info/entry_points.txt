@@ -1,0 +1,2 @@
+[console_scripts]
+masaq-eqra-analyze = analyze_quran_to_masaq:main
